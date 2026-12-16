@@ -31,14 +31,22 @@ document.querySelectorAll(".service-item").forEach(item=>{
     if(!item.classList.contains("expanded"))details.setAttribute("aria-hidden","true");
   });
 });
-document.querySelectorAll(".service-toggle").forEach(button=>{
-  button.addEventListener("click",()=>{
-    const expanded=button.getAttribute("aria-expanded")==="true";
-    button.setAttribute("aria-expanded",String(!expanded));
-    const item=button.closest(".service-item");
-    item.classList.toggle("expanded",!expanded);
-    item.querySelector(".service-details").setAttribute("aria-hidden",String(expanded));
+function toggleService(item){
+  const button=item.querySelector(".service-toggle");
+  const expanded=button.getAttribute("aria-expanded")==="true";
+  button.setAttribute("aria-expanded",String(!expanded));
+  item.classList.toggle("expanded",!expanded);
+  item.querySelector(".service-details").setAttribute("aria-hidden",String(expanded));
+}
+document.querySelectorAll(".service-item").forEach(item=>{
+  item.addEventListener("click",event=>{
+    if(event.target.closest(".service-toggle"))return;
+    toggleService(item);
   });
+});
+document.querySelectorAll(".service-toggle").forEach(button=>{
+  button.type="button";
+  button.addEventListener("click",()=>toggleService(button.closest(".service-item")));
 });
 const translations={
 ar:{

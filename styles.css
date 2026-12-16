@@ -72,7 +72,7 @@ html[dir="rtl"] body{font-family:"Noto Kufi Arabic","DM Sans",sans-serif}html[di
 .service-item.expanded .service-details{max-height:220px;opacity:1;padding:2px 40px 24px}
 .service-item.expanded .service-toggle{transform:rotate(45deg);background:rgba(199,255,61,.1);border-color:rgba(199,255,61,.4)}
 @media(hover:hover) and (pointer:fine){.service-item:hover .service-details{max-height:220px;opacity:1;padding:2px 40px 24px}.service-item:hover .service-toggle{transform:rotate(45deg);background:rgba(199,255,61,.1);border-color:rgba(199,255,61,.4)}}
-@media(max-width:760px){.service-item:hover{padding-left:0;padding-right:0}.service-main{min-width:0}.service-details{width:100%;min-width:0;grid-template-columns:minmax(0,1fr);gap:14px;padding-right:0;padding-left:0}.service-details>div{min-width:0;max-width:none}.service-details p{overflow-wrap:anywhere}.service-item.expanded .service-details{box-sizing:border-box;padding:10px 14px 20px;max-height:520px}.service-details p{font-size:11px}.service-details b{font-size:9px}.service-toggle{width:32px;height:32px}}
+@media(max-width:760px){.service-item:hover{padding-left:0;padding-right:0}.service-item{grid-template-columns:35px minmax(0,1fr) 44px;gap:12px}.service-main{min-width:0}.service-details{width:100%;min-width:0;grid-template-columns:minmax(0,1fr);gap:14px;padding-right:0;padding-left:0}.service-details>div{min-width:0;max-width:none}.service-details p{overflow-wrap:anywhere}.service-item.expanded .service-details{box-sizing:border-box;padding:10px 14px 20px;max-height:520px}.service-details p{font-size:11px}.service-details b{font-size:9px}.service-toggle{position:relative;z-index:5;width:44px;height:44px;touch-action:manipulation}}
 
 /* Small-screen refinements */
 @media(max-width:760px){
